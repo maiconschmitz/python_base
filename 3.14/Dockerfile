@@ -1,5 +1,5 @@
 # Imagem base otimizada para Python 3.14 com uv
-FROM python:3.14.9-slim
+FROM python:3.14.11-slim
 
 # Versao da linha Python suportada por este diretorio
 ARG PYTHON_VERSION=3.14
